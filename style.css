@@ -215,3 +215,7 @@ html[data-theme="dark"] .skip:focus{background:var(--white);color:var(--ink)}
  html[data-theme="dark"] .resume .role,html[data-theme="dark"] .resume h2{color:#172a35}
  .theme-toggle{display:none!important}
 }
+
+/* Keep the on-screen résumé readable in dark mode and its printed version white. */
+html[data-theme="dark"] .resume{background:var(--paper);color:var(--ink)}
+@media print{html[data-theme="dark"] .resume{background:#fff;color:#000}}
