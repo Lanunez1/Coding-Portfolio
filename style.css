@@ -94,3 +94,124 @@
 .case-note dd{font-size:.9rem;color:var(--muted);margin:0;line-height:1.55}
 @media(max-width:960px){.research-lead{gap:23px;grid-template-columns:1fr 1fr}.research-finding{grid-template-columns:1fr;gap:6px}}
 @media(max-width:680px){.research-section{padding-bottom:30px}.research-lead{grid-template-columns:1fr;gap:22px;padding:20px 0 24px}.research-lead h3{font-size:2.1rem}.research-finding{grid-template-columns:1fr;gap:8px}.research-notes{grid-template-columns:1fr}.research-note,.research-note+.research-note{padding:20px 0;border-left:0}.research-note+.research-note{border-top:1px solid var(--line)}.research-compact{grid-template-columns:1fr;gap:16px;padding-top:21px}.research-compact-image{order:2}.research-compact-image img{max-height:210px}.applied-section{padding-top:30px}.case-note{grid-template-columns:1fr;gap:12px}}
+
+/* Editorial typography — locally hosted, SIL Open Font License. */
+@font-face{font-family:Lora;src:url("fonts/lora-regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
+:root{--serif:Lora,Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color-scheme:light}
+body{font-size:16px;line-height:1.65}
+.brand{font-family:var(--serif);font-weight:400;font-size:1.32rem;letter-spacing:-.04em}
+.brand b{font-weight:400}
+.nav{min-height:70px}
+.nav-links{gap:23px}
+.nav-links a{font-size:.88rem;font-weight:400}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:2px;padding:6px 10px;color:var(--ink);background:transparent;font:400 .83rem/1.4 var(--sans);white-space:nowrap;cursor:pointer}
+.theme-toggle[hidden]{display:none}
+.theme-toggle:hover{background:var(--pale);border-color:var(--teal)}
+.theme-symbol{font-size:1.02rem;line-height:1;display:inline-block;color:var(--teal-dark)}
+.hero{gap:66px;padding-top:68px;padding-bottom:59px}
+.hero h1{font-size:clamp(3.15rem,6.3vw,5.7rem);font-weight:400;line-height:1.08;letter-spacing:-.055em;margin-bottom:20px}
+.hero h2{font-size:clamp(1.55rem,2.65vw,2.35rem);font-weight:400;line-height:1.25;letter-spacing:-.025em;margin-bottom:20px}
+.hero-intro{font-size:1.03rem;line-height:1.75}
+.eyebrow{font-weight:400;letter-spacing:.105em;font-size:.73rem}
+.hero-card{border:0;border-left:1px solid var(--line);border-radius:0;box-shadow:none;background:transparent;padding:16px 0 16px 29px}
+.profile-top{align-items:center;gap:20px}
+.profile-photo{border-radius:0;border:1px solid var(--line)}
+.profile-academic .gpa{font-size:clamp(2.3rem,3.4vw,3.5rem);letter-spacing:-.05em}
+.profile-academic .eyebrow{font-size:.66rem;letter-spacing:.09em}
+.hero-card hr{border-color:var(--line);margin:17px 0}
+.uni{font-family:var(--serif);font-weight:400;font-size:1.18rem;margin-bottom:13px}
+.degree strong,.graduation strong{font-weight:700}
+.button{font-weight:700;font-size:.88rem;border-radius:2px;padding:11px 17px;gap:10px}
+.button.secondary{border-color:var(--line)}
+.social a,.text-link,.code-source-link{font-weight:700}
+.experience-strip{gap:24px;border-block:1px solid var(--line)}
+.experience-strip div{border-left:0;padding-left:0}
+.experience-strip div+div{padding-left:19px;border-left:1px solid var(--line)}
+.experience-strip strong{font-weight:400;font-size:.98rem}
+.section{padding-top:64px;padding-bottom:64px}
+.section-head h2{font-size:clamp(1.9rem,3.1vw,2.7rem);line-height:1.17;letter-spacing:-.035em}
+.research-section{padding-bottom:38px}
+.research-lead{border-top:2px solid var(--teal-dark);gap:29px}
+.research-lead h3{font-size:clamp(1.65rem,2.75vw,2.45rem);line-height:1.23}
+.research-authors{font-weight:400;font-size:.81rem}
+.research-figure figure,.research-compact-image,.analysis-figure{border-radius:0}
+.research-finding>strong{font-size:clamp(1.75rem,3vw,2.55rem)}
+.research-note h3,.research-compact h3{font-size:1.43rem;line-height:1.25}
+.research-note .eyebrow,.research-compact .eyebrow{font-size:.72rem;font-weight:400}
+.applied-section{padding-top:35px}
+.applied-section .feature{border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
+.applied-section .feature-image{height:230px;padding:13px;background:var(--white);border:1px solid var(--line);border-top:0}
+.applied-section .feature-body{padding:20px 2px 0}
+.feature h3{font-family:var(--serif);font-weight:400;font-size:1.27rem;line-height:1.35;letter-spacing:-.018em}
+.feature-body .eyebrow{font-weight:400;font-size:.7rem}
+.outcome{gap:15px}
+.outcome strong{font-family:var(--serif);font-weight:400}
+.code-section{padding-top:0;padding-bottom:60px}
+.code-box{border:0;border-block:1px solid var(--line);border-radius:0;padding:29px 0;background:transparent;gap:36px}
+.code-list{border-left:1px solid var(--line);padding-left:24px}
+.code-list a{border-bottom:1px solid var(--line)}
+.code-list strong{font-weight:700}
+.skill-panel{border:0;border-left:1px solid var(--line);border-radius:0;background:transparent;padding:0 0 0 25px}
+.timeline article h3,.skill-panel h3,.about-grid h3{font-family:var(--serif);font-weight:400}
+.timeline-date,.location,.role{font-weight:400}
+.project-group h3{font-family:var(--serif);font-weight:400;font-size:1.17rem}
+.project-label strong{font-weight:700}
+.detail h1{font-size:clamp(2.3rem,4.5vw,3.8rem);line-height:1.16}
+.detail .panel{border:0;border-top:1px solid var(--line);background:transparent;border-radius:0;padding:26px 0}
+.detail .panel h2{font-family:var(--serif);font-size:1.52rem;font-weight:400;letter-spacing:-.025em}
+.detail .case-metrics>div{border:0;border-top:1px solid var(--line);border-radius:0;padding:13px 12px;background:transparent}
+.detail .case-steps li{border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;padding:14px 3px 10px}
+.case-steps li:before{color:var(--muted);font-weight:400}
+.case-diagram,.metric,.data-pipeline>div,.validation-grid>div,.panel.evidence>figure:not(.analysis-figure),.tag{border-radius:0}
+.case-note dt,.tag{font-weight:400}
+.resume h1{font-family:var(--serif);font-weight:400}
+.resume h2{font-weight:700}
+@media(max-width:960px){.nav-links{gap:13px}.hero{gap:32px;padding-top:50px;padding-bottom:40px}.hero-card{padding-left:20px}.applied-section .feature-image{height:205px}}
+@media(max-width:680px){
+ .nav-links{gap:10px 15px;margin-top:11px}.nav-links a{font-size:.83rem}.theme-toggle{font-size:.8rem;padding:4px 8px}
+ .hero{gap:24px;padding-top:35px;padding-bottom:28px}.hero h1{font-size:clamp(2.9rem,13vw,4.15rem)}.hero h2{font-size:1.66rem}.hero-intro{font-size:1rem}
+ .hero-card{border-left:0;border-top:1px solid var(--line);padding:19px 0 0}
+ .experience-strip{gap:11px}.experience-strip div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:11px}
+ .section{padding-block:41px}.research-section{padding-bottom:27px}.applied-section{padding-top:26px}.research-lead h3{font-size:1.95rem}.research-lead{gap:18px}
+ .applied-section .feature-image{height:212px}.applied-section .feature-body{padding:16px 0 0}
+ .code-section{padding-bottom:35px}.code-box{padding:20px 0;gap:17px}.code-list{border-left:0;padding-left:0}
+ .skill-panel{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}
+ .detail .panel{padding:18px 0}.detail .case-metrics>div{padding:10px 6px}
+}
+/* Dark palette: same visual identity, accessible contrasting surfaces. Light mode remains the original cream and teal. */
+:root[data-theme="dark"]{
+ color-scheme:dark;--ink:#e6efed;--muted:#aebfbc;--teal:#82cfc2;--teal-dark:#a1ded1;--paper:#172322;--white:#202e2c;--line:#40534f;--pale:#283b36
+}
+html[data-theme="dark"] .site-header{background:var(--paper)}
+html[data-theme="dark"] .button:not(.secondary):not(.light):not(.outline){background:#a1ded1;border-color:#a1ded1;color:#102825}
+html[data-theme="dark"] .button:not(.secondary):not(.light):not(.outline):hover{background:#c2eee4;border-color:#c2eee4}
+html[data-theme="dark"] .button.secondary{color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .profile-photo{border-color:var(--line)}
+html[data-theme="dark"] .experience-section{background:#202e2c;border-color:var(--line)}
+html[data-theme="dark"] .timeline,html[data-theme="dark"] .timeline article{border-color:var(--line)}
+html[data-theme="dark"] .contact-section{background:#101c1b;color:var(--ink);border-top:1px solid var(--line)}
+html[data-theme="dark"] .contact-inner p{color:var(--muted)}
+html[data-theme="dark"] .contact-inner .eyebrow{color:var(--teal)}
+html[data-theme="dark"] .button.light{background:#a1ded1;border-color:#a1ded1;color:#102825}
+html[data-theme="dark"] .button.outline{border-color:var(--teal);color:var(--ink)}
+html[data-theme="dark"] .button.outline:hover{background:var(--pale)}
+html[data-theme="dark"] .panel p,html[data-theme="dark"] .panel li{color:var(--muted)}
+html[data-theme="dark"] .tag,html[data-theme="dark"] .case-metrics>div,html[data-theme="dark"] .metric,html[data-theme="dark"] .case-steps li,html[data-theme="dark"] .data-pipeline>div,html[data-theme="dark"] .validation-grid>div,html[data-theme="dark"] .case-insight{border-color:var(--line);background:var(--pale);color:var(--ink)}
+html[data-theme="dark"] .detail .case-metrics>div,html[data-theme="dark"] .detail .case-steps li{background:transparent}
+html[data-theme="dark"] .result-table thead,html[data-theme="dark"] table thead{background:var(--pale)}
+html[data-theme="dark"] .case-context{border-color:var(--line)}
+html[data-theme="dark"] .case-insight{border-left-color:var(--teal)}
+/* Keep chart and screenshot pixels unchanged. Paper-colored image backgrounds preserve chart labels and transparent diagrams. */
+html[data-theme="dark"] .research-figure figure,html[data-theme="dark"] .research-compact-image,html[data-theme="dark"] .analysis-figure,html[data-theme="dark"] .panel.evidence>figure:not(.analysis-figure){background:var(--white);border-color:var(--line)}
+html[data-theme="dark"] .feature-image,html[data-theme="dark"] .applied-section .feature-image{background:#edf3f0;border-color:var(--line)}
+html[data-theme="dark"] .research-figure img,html[data-theme="dark"] .research-compact-image img,html[data-theme="dark"] .panel figure img,html[data-theme="dark"] .case-diagram img{background:#fcfbf8}
+html[data-theme="dark"] .skip:focus{background:var(--white);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ html[data-theme="dark"]{color-scheme:light;--ink:#172a35;--muted:#54636b;--teal:#116b66;--teal-dark:#0d514e;--paper:#fcfbf8;--white:#fff;--line:#d9dedb;--pale:#edf3f0}
+ html[data-theme="dark"] body,html[data-theme="dark"] .resume{background:white;color:black}
+ html[data-theme="dark"] .resume .role,html[data-theme="dark"] .resume h2{color:#172a35}
+ .theme-toggle{display:none!important}
+}
