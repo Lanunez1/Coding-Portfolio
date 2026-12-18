@@ -1,4 +1,4 @@
-# Luis Nunez | Quantitative Research & Coding Portfolio
+# Luis Nunez | Professional Portfolio
 
 **Econometrics · Data Analytics · Finance · Operations Research · Software Development**
 
@@ -6,9 +6,11 @@ I am pursuing a BBA in Business Analytics, Finance and Accounting and a BS in Co
 
 This public showcase summarizes selected research, coursework, analytical demonstrations and software projects. Complete implementations and eligible supporting materials are maintained separately and may be shared upon request, subject to applicable permissions.
 
-## Visual project showcase
+## Professional website and résumé
 
-[Open the portfolio website](https://lanunez1.github.io/Coding-Portfolio/) (live GitHub Pages showcase).
+[Open my professional portfolio](https://lanunez1.github.io/Coding-Portfolio/) · [View my public résumé](https://lanunez1.github.io/Coding-Portfolio/resume.html)
+
+The website brings together my professional experience, education, selected research and analytics case studies, technical skills, and the full 13-project showcase. The résumé is available in a print-friendly public format.
 
 [![Historical catalog content mix](visuals/netflix.svg)](projects/netflix.md)
 
@@ -74,5 +76,6 @@ Recruiters and research teams may request appropriate code samples or a project 
 Copyright © 2026 Luis Nunez, solely for original material authored and owned by Luis Nunez. All rights reserved. This notice does not claim ownership of third-party materials, collaborative contributions, underlying datasets or AI-generated material for which copyright may not apply. No additional license to use or redistribute protected material is granted by this showcase; applicable GitHub terms and legal exceptions remain unaffected.
 
 [GitHub profile](https://github.com/Lanunez1)
+
 
 
