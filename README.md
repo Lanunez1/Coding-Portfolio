@@ -61,3 +61,5 @@ Recruiters and research teams may request appropriate code samples or a project 
 Copyright © 2026 Luis Nunez, solely for original material authored and owned by Luis Nunez. All rights reserved. This notice does not claim ownership of third-party materials, collaborative contributions, underlying datasets or AI-generated material for which copyright may not apply. No additional license to use or redistribute protected material is granted by this showcase; applicable GitHub terms and legal exceptions remain unaffected.
 
 [GitHub profile](https://github.com/Lanunez1)
+
+
