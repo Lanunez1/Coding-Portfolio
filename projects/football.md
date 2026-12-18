@@ -4,6 +4,18 @@
 
 An interactive roster and player-comparison coursework project.
 
+## The problem
+
+How can an object-oriented application represent related player roles while providing a consistent search and comparison interface?
+
+The focus is software design rather than replicating a commercial football game. Demonstration values are not official player ratings or current club information.
+
+## At a glance
+
+- **120** — Demo roster records
+- **Java** — Object-oriented implementation
+- **Saved** — Original program screenshot
+
 ## Project overview
 
 **120** — Player records in the demonstration roster
@@ -22,12 +34,25 @@ This is a genuine saved screenshot of the program in use; the current committed 
 
 *Source: ProgramRunning(5).png, saved December 10, 2026. User-supplied evidence.*
 
-## Methodology
+## Approach and methodology
+
+1. **Model the player hierarchy:** Represent shared player attributes through abstract classes and use specialized types for position-specific behavior.
+2. **Build roster operations:** Support user selection, browsing and position filters over the demonstration roster.
+3. **Apply role-based comparison:** Use the custom scoring representation to compare two selected players.
+4. **Demonstrate the interface:** Capture the original console output showing striker filtering and a comparison workflow.
+
 
 Use abstract classes, inheritance and polymorphism to represent player roles and support selection and comparison.
+
+## Interpretation and next steps
+
+The original screenshot supports the claim that the course project implemented an interactive comparison flow. It does not establish that the latest private code has been rebuilt or that the demonstration ratings are authoritative.
+
+Add documented build instructions, input-validation tests and clear scoring specifications; verify the current Java version before asserting a new successful run.
 
 ## Evidence and attribution
 
 AI-assisted coursework. The roster and ratings are demonstration data, not official or live EA ratings. Diagram is an architectural overview, not a captured application screenshot.
 
 [Return to portfolio](../README.md)
+

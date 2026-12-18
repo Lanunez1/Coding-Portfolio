@@ -4,6 +4,18 @@
 
 Explores the environmental implications of adopting AI in financial services.
 
+## The problem
+
+How can a financial institution evaluate the environmental implications of deploying AI, including the water and carbon footprint of computing?
+
+AI infrastructure decisions involve more than model performance. The team examined resource requirements and environmental indicators to frame sustainability considerations alongside business adoption.
+
+## At a glance
+
+- **3** — Group models (résumé)
+- **5** — Reported WUE predictions shown
+- **BNY** — Team presentation audience
+
 ## Project overview
 
 ![AI and Environmental Sustainability in Finance conceptual diagram](../visuals/sustainability.svg)
@@ -28,12 +40,25 @@ These are model predictions reported by the team, not measured facility-level wa
 
 *Source: Carnegie Mellon Business Analytics Summer Summit, BNY, Group 5 (2025), AI+S-BNY-Group5.pdf, slides 8–10. Collaborative research.*
 
-## Methodology
+## Approach and methodology
+
+1. **Frame the problem:** Consider AI computation, data-center resources and environmental factors relevant to financial services.
+2. **Build predictive models:** Use statistical learning, including a random forest regression for water usage effectiveness and a separate carbon-emissions model.
+3. **Summarize reported outputs:** Communicate the model’s environmental estimates in the team presentation, including predicted WUE values.
+4. **Qualify the predictions:** Distinguish predicted values from observed water use; note that retained results lack independent replication and uncertainty estimates.
+
 
 The collaborative team considered random forest regression for water usage effectiveness, predictive carbon-emissions modeling and computational requirements.
+
+## Interpretation and next steps
+
+The presentation shows how analytics can help frame an environmental impact assessment. The very narrow spread in reported WUE predictions does not establish a meaningful state ranking or a siting recommendation.
+
+Recover the original feature definitions, training data, model evaluation and sensitivity checks before presenting these values as validated comparative estimates.
 
 ## Evidence and attribution
 
 Carnegie Mellon Business Analytics Summer Summit, BNY, Group 5 (2025). Original model code and data unavailable. The original presentation's reported predictions are shown above; they have not been independently reproduced.
 
 [Return to portfolio](../README.md)
+

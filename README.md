@@ -10,7 +10,7 @@ This public showcase summarizes selected research, coursework, analytical demons
 
 [Open my professional portfolio](https://lanunez1.github.io/Coding-Portfolio/) · [View my public résumé](https://lanunez1.github.io/Coding-Portfolio/resume.html)
 
-The website brings together my professional experience, education, selected research and analytics case studies, technical skills, and the full 13-project showcase. The résumé is available in a print-friendly public format.
+The website brings together my professional experience, education, selected research and analytics case studies, technical skills, and the full 13-project showcase. Each case study includes a project question, methodology, evidence, interpretation and next steps; new result charts are drawn from documented or reproduced model output. The résumé is available in a print-friendly public format.
 
 [![Historical catalog content mix](visuals/netflix.svg)](projects/netflix.md)
 
