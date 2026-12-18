@@ -8,13 +8,26 @@ This public showcase summarizes selected research, coursework, analytical demons
 
 ## Visual project showcase
 
-[Open the portfolio website](https://lanunez1.github.io/Coding-Portfolio/) (available after GitHub Pages is enabled).
+[Open the portfolio website](https://lanunez1.github.io/Coding-Portfolio/) (live GitHub Pages showcase).
 
 [![Historical catalog content mix](visuals/netflix.svg)](projects/netflix.md)
 
 [![Synthetic forecast benchmark](visuals/marketcast.svg)](projects/marketcast.md)
 
 The charts above are redrawn from saved or documented results. Each linked project page below includes a method diagram or output summary, with attribution and limitations.
+
+## Selected research findings & execution evidence
+
+| Project | Evidence |
+| --- | --- |
+| [Higher education](projects/education.md) | Reported baseline association of about $188 higher annual median earnings at 10 years per additional $1,000 spent annually per FTE (p = 0.008); not causal. Robustness details on project page. |
+| [Environmental sustainability](projects/sustainability.md) | Original WUE prediction table from collaborative CMU/BNY case study; model not independently reproduced. |
+| [Netflix](projects/netflix.md) | Two original saved notebook charts; historical analysis, not a fresh rerun. |
+| [Distribution routing](projects/routing.md) | Executed SciPy model: 7,922 vs 8,267 miles. |
+| [Football squad builder](projects/football.md) | Original program screenshot. |
+| [C++ Pokédex](projects/pokedex.md) | Compiled and executed; actual console transcript. |
+
+The startup, bond, gasoline blending, distribution routing, sales simulation and educational diet optimization scripts were rerun on December 18, 2026; their pages document the results and limitations. The Java screenshot is from an earlier user-supplied run. Research findings are reported from the original materials, not newly replicated.
 
 ## Research and data analytics
 
