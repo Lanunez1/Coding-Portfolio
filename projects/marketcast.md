@@ -47,5 +47,7 @@ Reproduce forecast metrics in a dependency-complete environment, then investigat
 
 Adaptation of supplied HWK4 notebook. The naive benchmark marginally outperformed ARIMA in the documented offline run. No live-market performance or investment claim. Original live dashboard not verified.
 
+[Review selected source code](https://github.com/Lanunez1/Coding-Samples/tree/main/marketcast) — see attribution and validation notes.
+
 [Return to portfolio](../README.md)
 

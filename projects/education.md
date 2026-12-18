@@ -58,5 +58,7 @@ Reproduce the tables against the original inputs and document sample constructio
 
 Collaborative coursework with Luis A. Nunez, Lucas Estrada and Luka Pilipovic. AI-assisted replication materials. The reported paper results are shown above; the replication has not been fully verified.
 
+[Review selected source code](https://github.com/Lanunez1/Coding-Samples/tree/main/stata-econometrics) — see attribution and validation notes.
+
 [Return to portfolio](../README.md)
 

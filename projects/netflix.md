@@ -57,5 +57,7 @@ Recover the original CSV, audit date parsing, duplicates, missing fields and mul
 
 The chart is redrawn from saved notebook counts, not a newly executed analysis. Original CSV unavailable; some missing-value handling and country/cast and season calculations need validation. AI-assisted presentation.
 
+[Review selected source code](https://github.com/Lanunez1/Coding-Samples/tree/main/netflix-eda) — see attribution and validation notes.
+
 [Return to portfolio](../README.md)
 

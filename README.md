@@ -4,7 +4,7 @@
 
 I am pursuing a BBA in Business Analytics, Finance and Accounting and a BS in Computer Information Systems at Loyola University New Orleans. My interests include applied economics, financial analytics and the use of programming to answer business and policy questions.
 
-This public showcase summarizes selected research, coursework, analytical demonstrations and software projects. Complete implementations and eligible supporting materials are maintained separately and may be shared upon request, subject to applicable permissions.
+This public showcase summarizes selected research, coursework, analytical demonstrations and software projects. Selected source-code excerpts and adaptations with fictional fixtures and validation notes are published separately in [Coding-Samples](https://github.com/Lanunez1/Coding-Samples). Complete private implementations and original supporting materials remain unpublished and may be shared upon request only when permissions allow.
 
 ## Professional website and résumé
 

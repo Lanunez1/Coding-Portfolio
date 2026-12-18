@@ -62,5 +62,7 @@ Calibrate assumptions against actual customer and weather data and validate the 
 
 Adapted from a supplied course case study. Random outputs vary; trial count is a model setting, not a sales result.
 
+[Review selected source code](https://github.com/Lanunez1/Coding-Samples/tree/main/simulation) — see attribution and validation notes.
+
 [Return to portfolio](../README.md)
 

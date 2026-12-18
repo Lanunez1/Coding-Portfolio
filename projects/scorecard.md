@@ -40,5 +40,7 @@ Revalidate the external download, variable selection, join keys, missing-value r
 
 AI-assisted research-support code. Full execution and the original external download have not been revalidated.
 
+[Review selected source code](https://github.com/Lanunez1/Coding-Samples/tree/main/scorecard-extractor) — see attribution and validation notes.
+
 [Return to portfolio](../README.md)
 
